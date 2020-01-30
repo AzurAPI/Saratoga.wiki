@@ -45,7 +45,7 @@ setTimeout(() => {
 }, 60000);
 
 // update caches 30s after the local data update
-setTimeout(() => client.updateCache(), 90000);
+setTimeout(() => client.updater.updateCache(), 90000);
 ```
 
 - Child Process
@@ -57,7 +57,7 @@ const client = new Saratoga();
 // since we already know master process updated the local data 60s after it booted up, 
 // we can just update our child data cache after the master process does the local update,
 // to sync caches across process
-setTimeout(() => client.updateCache(), 90000);
+setTimeout(() => client.updater.updateCache(), 90000);
 ```
 
 - Notes you just need to remember in here:
