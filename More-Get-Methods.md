@@ -20,6 +20,7 @@ client.ships.getByKoreanName(name);
 ```
 
 ## Equipment Getters
+> Equipment getters are methods from `Saratoga#equipments`
 ```js
 const { Saratoga } = require('saratoga');
 
