@@ -12,7 +12,7 @@ const { Saratoga } = require('saratoga');
 
 const client = new Saratoga();
 
-// hot reloads after 10 seconds
+// hot reloads after 10 seconds if there is any updates
 setTimeout(() => {
   client.updater.checkForUpdate()
     .then(res => {
