@@ -1,4 +1,4 @@
-# Hot Reloading
+# Hot Reloading (Updating Ship & Equipment Data)
 > ``Saratoga`` has the ability to *Hot Reload* her cache data, hence letting you update your data without any downtime. 
 
 > Saratoga's hot reloading is made as async as possible to prevent it blocking your Node.js Event loop.
