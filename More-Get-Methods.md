@@ -19,7 +19,7 @@ client.ships.getByJapaneseName(name);
 client.ships.getByKoreanName(name);
 ```
 
-> Ship Return Data Example
+> Ship Return Data Example. `If an method returns an array, then expect an array of this data`
 ```js
 {
   wikiUrl: 'https://azurlane.koumakan.jp/Saratoga',
@@ -391,7 +391,7 @@ client.equipments.getByJapaneseName(name);
 client.equipments.getByKoreanName(name);
 ```
 
-> Equipment Return Data Example
+> Equipment Return Data Example `If an method returns an array, then expect an array of this data`
 ```js
 {
   wikiUrl: 'https://azurlane.koumakan.jp/Quadruple_130mm_(Mle_1932)',
