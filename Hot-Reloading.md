@@ -3,7 +3,7 @@
 
 > Saratoga's hot reloading is made as async as possible to prevent it blocking your Node.js Event loop.
 
-> Hot Reloading can be as easy as a cake (For single process node.js Programs), or a bit complicated (For Sharded/Clusterized Node.js programs).
+> Hot Reloading can be as easy as a cake (For single process Node.js Programs), or a bit complicated (For Sharded/Clusterized Node.js programs).
 
 ### Easy: Hot Reloading a single process program
 > In single process programs, or non clustered programs, or non sharded programs, whatever you call it, we don't need to worry about processes accessing the *same* data, hence we can just do the easiest way to hot reload the data, which is by invoking `Saratoga.updater.updateDataAndCache()`
