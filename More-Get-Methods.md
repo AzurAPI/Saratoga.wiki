@@ -13,10 +13,7 @@ client.ships.getAllByNationality(nationality);
 client.ships.getAllByHullType(hullType);
 client.ships.getAllByRarity(rarity);
 client.ships.getById(id);
-client.ships.getByEnglishName(name);
-client.ships.getByChineseName(name);
-client.ships.getByJapaneseName(name);
-client.ships.getByKoreanName(name);
+client.ships.searchShipByName(name, limit = 10);
 ```
 
 > Ship Return Data Example. `If an method returns an array, then expect an array of this data`
@@ -385,11 +382,7 @@ const client = new Saratoga();
 
 client.equipments.getAllByCategory(category);
 client.equipments.getAllByNationality(nationality);
-client.equipments.getByEnglishName(name);
-client.equipments.getByChineseName(name);
-client.equipments.getByJapaneseName(name);
-client.equipments.getByKoreanName(name);
-```
+client.equipments.searchByEquipmentName(name, limit = 10);
 
 > Equipment Return Data Example `If an method returns an array, then expect an array of this data`
 ```js
